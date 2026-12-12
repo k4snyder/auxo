@@ -1,0 +1,20 @@
+# Private work stays outside the distribution
+.auxo/
+data/
+outputs/
+dist/
+.env
+.env.*
+*.key
+*.pem
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.sqlite*
+*.db
+*.ipynb
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+.DS_Store

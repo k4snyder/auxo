@@ -1,0 +1,5 @@
+day,order_id,event,amount
+Tuesday,Q,sale,22
+Tuesday,R,sale,19
+Wednesday,S,sale,30
+Wednesday,R,refund,-19
